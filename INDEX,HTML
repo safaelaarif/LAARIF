@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spécifications GPT-OSS-120B</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+        .container {
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .badge {
+            background: #3498db;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background: #fafafa;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #2980b9;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #e67e22;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>GPT-OSS-120B <span class="badge">Open-Weight</span></h1>
+    <p>Le modèle de langage <strong>Mixture-of-Experts (MoE)</strong> d'OpenAI conçu pour le raisonnement de haut niveau et les cas d'usage agentiques.</p>
+
+    
+
+    <div class="grid">
+        <div class="card">
+            <h3>Architecture</h3>
+            <ul>
+                <li><strong>Paramètres totaux :</strong> 117B</li>
+                <li><strong>Paramètres actifs :</strong> <span class="highlight">5.1B per pass</span></li>
+                <li><strong>Optimisation :</strong> MXFP4 Quantization</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Capacités Native</h3>
+            <ul>
+                <li>Chain-of-Thought (CoT)</li>
+                <li>Appels de fonctions</li>
+                <li>Navigation Web</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card" style="margin-top: 20px; border-left-color: #27ae60;">
+        <h3>Performance Matérielle</h3>
+        <p>Optimisé pour fonctionner sur un unique <strong>GPU NVIDIA H100</strong>, offrant une efficacité de production sans précédent pour un modèle de cette taille.</p>
+    </div>
+</div>
+
+</body>
+</html>
